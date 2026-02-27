@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Fruits - FreshFruits</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation (same as homepage) -->
+    <nav class="navbar">
+        <!-- Same navigation code as homepage -->
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Fresh Fruits</h1>
+            <p>Explore our wide variety of fresh, organic fruits</p>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-bar">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search fruits...">
+                </div>
+                <select class="filter-select">
+                    <option>All Categories</option>
+                    <option>Citrus Fruits</option>
+                    <option>Berries</option>
+                    <option>Tropical Fruits</option>
+                    <option>Stone Fruits</option>
+                </select>
+                <select class="filter-select">
+                    <option>Sort by: Default</option>
+                    <option>Price: Low to High</option>
+                    <option>Price: High to Low</option>
+                    <option>Name: A to Z</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fruits Grid -->
+    <section class="fruits-catalog">
+        <div class="container">
+            <div class="fruits-grid-large">
+                <div class="fruit-card-large">
+                    <img src="https://images.unsplash.com/photo-1557800636-894a64c1696f?w=500" alt="Apples">
+                    <div class="fruit-info">
+                        <h3>Fresh Red Apples</h3>
+                        <p class="fruit-category">Category: Pome Fruits</p>
+                        <p class="fruit-description">Crisp, sweet, and perfectly ripe apples from local orchards.</p>
+                        <div class="fruit-price">$2.99/lb</div>
+                        <div class="fruit-actions">
+                            <input type="number" value="1" min="1" class="quantity-input">
+                            <button class="btn-add-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="fruit-card-large">
+                    <img src="https://images.unsplash.com/photo-1611080626919-7cf5a9dbab5b?w=500" alt="Oranges">
+                    <div class="fruit-info">
+                        <h3>Juicy Oranges</h3>
+                        <p class="fruit-category">Category: Citrus Fruits</p>
+                        <p class="fruit-description">Seedless, juicy oranges perfect for fresh juice or snacking.</p>
+                        <div class="fruit-price">$3.99/lb</div>
+                        <div class="fruit-actions">
+                            <input type="number" value="1" min="1" class="quantity-input">
+                            <button class="btn-add-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="fruit-card-large">
+                    <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=500" alt="Bananas">
+                    <div class="fruit-info">
+                        <h3>Organic Bananas</h3>
+                        <p class="fruit-category">Category: Tropical Fruits</p>
+                        <p class="fruit-description">Sweet, creamy organic bananas, rich in potassium.</p>
+                        <div class="fruit-price">$1.99/lb</div>
+                        <div class="fruit-actions">
+                            <input type="number" value="1" min="1" class="quantity-input">
+                            <button class="btn-add-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Add more fruit cards as needed -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (same as homepage) -->
+    <footer>
+        <!-- Same footer code as homepage -->
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
